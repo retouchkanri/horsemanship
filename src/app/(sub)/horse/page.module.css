@@ -1,0 +1,91 @@
+.hero {
+  margin-bottom: clamp(28px, 4vw, 44px);
+  padding-bottom: clamp(20px, 3vw, 28px);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.kicker {
+  margin-bottom: 6px;
+  color: var(--c-green);
+  font-size: clamp(14px, 1.6vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.title {
+  margin-bottom: 0.8em;
+  font-size: clamp(24px, 3.4vw, 36px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.lead {
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.impact {
+  display: grid;
+  gap: 16px;
+  margin: 0 0 2em;
+}
+
+@media (min-width: 640px) {
+  .impact {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.blankPhoto {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  background: #f3f3f3;
+  border: 1px solid var(--c-line);
+}
+
+.impact .blankPhoto {
+  min-height: 220px;
+}
+
+.quote {
+  margin: 2.2em 0 1.4em;
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.motto {
+  margin: 1.6em 0 0.6em;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.horses {
+  display: grid;
+  gap: 28px;
+  margin: 2em 0;
+}
+
+.horse {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .horse {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.slot {
+  display: grid;
+  gap: 10px;
+}
+
+.blankComment {
+  min-height: 88px;
+  background: #fafafa;
+  border: 1px solid var(--c-line);
+}

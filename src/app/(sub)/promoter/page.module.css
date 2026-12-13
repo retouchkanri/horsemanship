@@ -1,13 +1,56 @@
+.hero {
+  margin-bottom: clamp(28px, 4vw, 44px);
+  padding-bottom: clamp(20px, 3vw, 28px);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.kicker {
+  margin-bottom: 6px;
+  color: var(--c-green);
+  font-size: clamp(18px, 2.2vw, 28px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+
+.title {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.subtitle {
+  margin-top: 0.4em;
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 700;
+}
+
+.tagline {
+  margin-top: 1em;
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.sectionLabel {
+  margin: 2.2em 0 0.4em;
+  color: var(--c-green);
+  font-family: var(--font-en);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
 .info {
   display: grid;
   gap: 0;
-  margin-bottom: 1.2em;
+  margin: 1.2em 0;
   border-top: 1px solid var(--c-line-strong);
 }
 
 .info > div {
   display: grid;
-  grid-template-columns: 5.5em 1fr;
+  grid-template-columns: 9.5em 1fr;
   gap: 12px;
   padding: 12px 0;
   border-bottom: 1px solid var(--c-line-strong);
@@ -20,4 +63,47 @@
 
 .info dd {
   min-width: 0;
+}
+
+.missionTitle,
+.purposeTitle,
+.messageTitle {
+  margin: 0.4em 0 1em;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.purposes {
+  margin: 0 0 1.6em;
+  padding-left: 1.4em;
+}
+
+.messageLead {
+  margin-bottom: 1.2em;
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 700;
+}
+
+.portrait {
+  display: block;
+  width: min(100%, 221px);
+  min-height: 206px;
+  margin: 0 auto 1.6em;
+  background: #f3f3f3;
+  border: 1px solid var(--c-line);
+}
+
+.closing {
+  margin-top: 2.4em;
+  text-align: right;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+@media (min-width: 768px) {
+  .portrait {
+    float: right;
+    margin: 0.2em 0 1.4em 2em;
+  }
 }

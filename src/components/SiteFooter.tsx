@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Img } from "./Img";
 import { PageTop } from "./PageTop";
-import { TEL, TEL_HREF, areaGroups, footerNav } from "@/lib/site";
+import { FAX, SITE_NAME, TEL, TEL_HREF, areaGroups, footerNav } from "@/lib/site";
 import styles from "./SiteFooter.module.css";
 
 export function SiteFooter() {
@@ -12,18 +12,22 @@ export function SiteFooter() {
       <footer id="footer" className={styles.footer}>
         <div className={`container ${styles.inner}`}>
           <div className={styles.info}>
-            <Img src="/images/theme/img_cmn/footer_logo.png" alt="全国中高生馬術選手権大会" className={styles.footerLogo} />
+            <Img src="/images/theme/img_cmn/footer_logo.png" alt={SITE_NAME} className={styles.footerLogo} />
             <Img src="/images/theme/img_cmn/footer_hp.png" alt="" className={styles.footerHp} />
             <p className={styles.address}>
-              全国中高生馬術選手権大会　実行委員会　事務局
+              引退競走馬支援・次世代人材育成プロジェクト
               <br />
-              〒289-1213　千葉県山武市雨坪10番地　馬事学院内
+              RETOUCH FUTURE CUP
+              <br />
+              全国中学生・高校生馬術選手権大会　実行委員会 事務局
+              <br />
+              〒289-1213　千葉県山武市雨坪10番地
               <br />
               TEL：
               <a href={TEL_HREF} className={`tel ${styles.tel}`}>
                 {TEL}
               </a>
-              （FAX：ございません）
+              　FAX：{FAX}
               <br />
               お問い合わせフォームは<Link href="/contact/">こちら</Link>
             </p>

@@ -1,0 +1,74 @@
+.hero {
+  margin-bottom: clamp(28px, 4vw, 44px);
+  padding-bottom: clamp(20px, 3vw, 28px);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.kicker {
+  margin-bottom: 6px;
+  color: var(--c-green);
+  font-size: clamp(14px, 1.6vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.title {
+  margin-bottom: 0.8em;
+  font-size: clamp(24px, 3.4vw, 36px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.tagline {
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.motto {
+  margin-top: 0.4em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.catch {
+  margin: 1.2em 0 0;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.photo {
+  display: block;
+  margin: 0 0 1.6em;
+}
+
+.gridPhoto {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2em auto;
+}
+
+.sectionTitle {
+  clear: both;
+  margin: 2.4em 0 1.2em;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.closing {
+  margin-top: 2.4em;
+  text-align: right;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+@media (min-width: 768px) {
+  .photo {
+    float: right;
+    max-width: min(42%, 280px);
+    margin: 0.4em 0 1.4em 2.4em;
+  }
+}

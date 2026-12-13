@@ -11,7 +11,7 @@
 
 ```bash
 npm install
-npm run dev      # 開発サーバー http://localhost:3000
+npm run dev      # 開発サーバー http://localhost:3020
 npm run build    # 本番ビルド
 npm start        # 本番サーバー
 npm run lint     # ESLint

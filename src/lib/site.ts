@@ -1,6 +1,7 @@
 import type { ImageSrc } from "./images";
 
-export const SITE_NAME = "全国中高生馬術選手権大会";
+export const SITE_NAME = "RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会";
+export const FAX = "050-6875-3337";
 export const SITE_URL = "https://horsemanship.biz";
 export const TEL = "050-6875-3336";
 export const TEL_HREF = "tel:05068753336";
@@ -20,7 +21,7 @@ export const mainNav: NavItem[] = [
 /** フッターメニュー */
 export const footerNav: NavItem[] = [
   { href: "/", ja: "ホーム" },
-  { href: "/about/", ja: "全国中高生馬術選手権大会とは？" },
+  { href: "/about/", ja: "全国中学生・高校生馬術選手権大会とは？" },
   { href: "/access/", ja: "会場・アクセス案内" },
   { href: "/qa/", ja: "よくある質問Ｑ＆Ａ" },
   { href: "/promoter/", ja: "主催者情報" },

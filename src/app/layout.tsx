@@ -24,9 +24,9 @@ const roboto = Roboto({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
-  description: "全国中高生馬術選手権大会のウェブサイトです。",
+  description: "引退競走馬支援・次世代人材育成プロジェクト RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会のウェブサイトです。",
   openGraph: {
-    siteName: `${SITE_NAME} | 全国中高生馬術選手権大会のウェブサイトです。`,
+    siteName: `${SITE_NAME} | 引退競走馬支援・次世代人材育成プロジェクト`,
     locale: "ja_JP",
     type: "website",
   },

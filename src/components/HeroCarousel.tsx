@@ -75,7 +75,7 @@ export function HeroCarousel() {
             >
               <Link
                 href="/boshu/"
-                aria-label="第21回　全国中学生・高校生馬術選手権大会のお申し込み"
+                aria-label="第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会のお申し込み"
                 tabIndex={pos === "center" ? undefined : -1}
                 draggable={false}
                 onClick={(e) => {

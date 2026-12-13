@@ -1,7 +1,7 @@
 /** フォームごとの設定（サーバー・クライアント共通） */
 export const forms = {
   contact: { subject: "【全国中高生馬術選手権大会】お問い合わせ", thanksPath: "/contact_thanks/" },
-  boshu: { subject: "【全国中高生馬術選手権大会】参加エントリー（仮お申し込み）", thanksPath: "/boshu_thanks/" },
+  boshu: { subject: "【RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会】参加エントリー（仮お申し込み）", thanksPath: "/boshu_thanks/" },
   support: { subject: "【全国中高生馬術選手権大会】協賛スポンサーお申込み", thanksPath: "/support_thanks/" },
 } as const;
 

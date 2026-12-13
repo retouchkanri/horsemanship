@@ -31,7 +31,7 @@ export function Sidebar() {
         <Link href="/boshu/">
           <Img
             src="/images/theme/img/top/ban_boshu_21_2.png"
-            alt="第21回 全国中高生馬術選手権大会 参加者募集中!!"
+            alt="第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会 参加者募集"
             sizes="(min-width: 1080px) 320px, (min-width: 768px) 449px, 100vw"
           />
         </Link>

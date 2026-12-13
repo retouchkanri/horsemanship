@@ -6,6 +6,8 @@ export const imageSizes = {
   "/images/theme/images/menuOpen.png": [28, 66],
   "/images/theme/img/about/img_001.jpg": [280, 185],
   "/images/theme/img/about/img_002.jpg": [640, 445],
+  "/images/theme/img/about/retouch_group.png": [280, 185],
+  "/images/theme/img/about/retouch_grid.png": [886, 604],
   "/images/theme/img/access/img_001.jpg": [230, 150],
   "/images/theme/img/access/img_map.gif": [310, 205],
   "/images/theme/img/champion/img_000.jpg": [280, 185],

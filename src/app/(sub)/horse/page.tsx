@@ -1,27 +1,82 @@
-import { Img } from "@/components/Img";
-import { PageTitle } from "@/components/PageTitle";
 import { pageMetadata } from "@/lib/metadata";
+import styles from "./page.module.css";
 
 export const metadata = pageMetadata({
-  title: "引退馬・肥育場からの「馬術競技馬」へ転身！全国高校生馬術選手権大会／引退馬を救う！",
+  title: "この大会で活躍する引退競走馬たち｜RETOUCH FUTURE CUP",
   description:
-    "競馬の役目を終えた引退馬・肥育場からの馬たちを再調教して、馬術競技馬に転身！中学生・高校生たちの全国高校生馬術選手権大会で活躍する馬たちの紹介！馬の学校 東関東馬事高等学院で過ごす馬たちの紹介！スポンサー募集・協賛募集。馬術競技として活躍する引退競走馬の紹介【馬の紹介】",
-  keywords: "競技馬,購入,馬の売買,売り馬情報,引退競走馬,乗馬レッスン馬,乗用馬",
+    "RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会では、競走馬としての役目を終え、乗用馬への転用調教を経て、馬術競技馬として新たな道を歩む引退競走馬たちが活躍します。",
+  keywords: "競技馬,引退競走馬,馬術競技馬,RETOUCH FUTURE CUP,貸与馬方式",
   path: "/horse/",
 });
+
+const HORSE_SLOTS = 12;
 
 export default function Page() {
   return (
     <article id="post-16" className="entry">
-      <PageTitle sub="全国中高校生馬術選手権大会" main="この馬術大会で活躍する競技馬の紹介" />
+      <header className={styles.hero}>
+        <p className={styles.kicker}>RETOUCH FUTURE CUP</p>
+        <h1 className={styles.title}>この大会で活躍する引退競走馬たち</h1>
+        <p className={styles.lead}>
+          かつて競馬場を駆け抜けた馬たちが、
+          <br />
+          若き選手たちの夢を支えるパートナーに。
+        </p>
+      </header>
+
+      <div className={styles.impact} aria-hidden="true">
+        <span className={styles.blankPhoto} />
+        <span className={styles.blankPhoto} />
+      </div>
+
       <p>
-        <Img src="/images/theme/img/horse/img_001.jpg" className="alignright" />
-        この全国中高生馬術選手権大会では、主に競走馬を引退した<strong className="marker">＂引退競走馬＂</strong>
-        を馬術競技馬に転用調教をおこなった馬たちを活用しております。各選手たちが予め抽選により、それぞれ騎乗する馬が決まり、同じ馬に2名・3名の選手が騎乗し、上位者が勝ち上がる「貸与馬方式（たいよばほうしき）」を取り入れたトーナメントで優勝者・入賞者が決定いたします。そのため、馬のレベルの差に関係なく「出場選手個人の技術とキャリアのみで勝敗が決定」する方式を取り入れています。この貸与馬方式の馬術競技は、大学の馬術界などの「全日本学生馬術選手権大会」などでも取り入れられています。過去の全国高校生馬術選手権大会で活躍した馬をご紹介します。
+        RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会では、競走馬としての役目を終え、乗用馬への転用調教を経て、馬術競技馬として新たな道を歩む引退競走馬たちが活躍します。競走馬としての引退は、馬たちの可能性の終わりではありません。一頭一頭の個性や能力を生かし、人との信頼関係を築きながら、新たな活躍の場へとつなげていくことが、私たちの目指す引退競走馬支援の一つです。
+      </p>
+      <p>
+        本大会では、選手が抽選によって騎乗馬を決定し、同じ馬に2～3名の選手が騎乗して競い合う「貸与馬方式（たいよばほうしき）」を採用しています。馬の能力差による影響を抑え、選手自身の騎乗技術や判断力、対応力、馬の個性を理解する力が問われるトーナメント方式によって、優勝者・入賞者を決定します。
+      </p>
+      <p>
+        初めて出会う馬の気持ちを理解し、限られた時間の中で信頼関係を築き、その馬の持つ能力を引き出すこと。そこには、馬術というスポーツの本質ともいえる、人と馬とのコミュニケーションがあります。
+      </p>
+
+      <p className={styles.quote}>
+        引退競走馬が若者たちの成長を支え、
+        <br />
+        成長した若者たちが、
+        <br />
+        やがて馬たちの未来を支えていく。
+      </p>
+      <p>
+        本大会を通じて、引退競走馬の魅力や可能性を広く社会に伝えるとともに、馬と人が互いに支え合う未来を築いていきたいと考えています。
+      </p>
+      <p>ここでは、過去の全国中高生馬術選手権大会で活躍し、若き選手たちの挑戦を支えてくれた馬たちをご紹介します。</p>
+      <p className={styles.motto}>
+        馬の未来をつなぐ。若者の未来を育てる。
+        <br />
+        FOR HORSES. FOR THE NEXT GENERATION
       </p>
       <p className="note">
-        ※過去に活用した競技参加馬の紹介であり、次回戦で活用する馬は全国高校生馬術選手権大会の当日に発表いたします。あくまで過去の参考例としてご参照ください。
+        ※掲載している馬たちは、過去の大会で活躍した競技馬です。次回大会で使用する競技馬については、大会当日に発表いたします。参考としてご覧ください。
       </p>
+
+      <div className={styles.horses}>
+        {Array.from({ length: HORSE_SLOTS }, (_, i) => (
+          <article key={i} className={styles.horse} aria-label={`競技馬 ${i + 1}`}>
+            <div className={styles.slot}>
+              <span className={styles.blankPhoto} aria-hidden="true" />
+              <span className={styles.blankComment} aria-hidden="true" />
+            </div>
+            <div className={styles.slot}>
+              <span className={styles.blankPhoto} aria-hidden="true" />
+              <span className={styles.blankComment} aria-hidden="true" />
+            </div>
+            <div className={styles.slot}>
+              <span className={styles.blankPhoto} aria-hidden="true" />
+              <span className={styles.blankComment} aria-hidden="true" />
+            </div>
+          </article>
+        ))}
+      </div>
     </article>
   );
 }

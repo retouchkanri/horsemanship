@@ -48,7 +48,7 @@ export function SiteHeader() {
                 {TEL}
               </a>
               <br />
-              <span className={styles.contactUnder}>実行委員会 （株）馬事学院 事務局内</span>
+              <span className={styles.contactUnder}>実行委員会 事務局</span>
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export function SiteHeader() {
             {TEL}
           </a>
           <br />
-          <span className={styles.contactUnder}>実行委員会 （株）馬事学院 事務局内</span>
+          <span className={styles.contactUnder}>実行委員会 事務局</span>
         </p>
       </div>
 
@@ -101,7 +101,7 @@ export function SiteHeader() {
               <Img src="/images/theme/img_cmn/icon_tel.png" alt="" className={styles.telIcon} />
               {TEL}
             </span>
-            <small>実行委員会 （株）馬事学院 事務局内</small>
+            <small>実行委員会 事務局</small>
           </a>
         </nav>
       </div>
