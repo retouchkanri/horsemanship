@@ -7,7 +7,7 @@ export const metadata = pageMetadata({
   title: "馬術競技会取材／全国高校生馬術選手権大会の取材依頼はこちら",
   description: "高校生たちが精一杯頑張る馬術競技大会！２日間の全国高校生馬術選手権大会の取材・リリース！",
   keywords: "新聞,取材,馬,学校,スポーツ,乗馬大会,女子高生,高校生,東京,千葉,夢",
-  path: "/koho/",
+  path: "/press/",
 });
 
 export default function Page() {

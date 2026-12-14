@@ -5,7 +5,7 @@ export const metadata = pageMetadata({
   title: "お申込みありがとうございました。",
   description: "お申込みありがとうございました。",
   keywords: "馬術大会,高校馬術,インターハイ,大学馬術セレクション制度,日本大学,専修大学,明治大学,馬術部,進学",
-  path: "/support_thanks/",
+  path: "/support-thanks/",
 });
 
 export default function Page() {

@@ -1,38 +1,37 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { PageTitle } from "@/components/PageTitle";
 import { PostList } from "@/components/PostList";
 import { pageMetadata } from "@/lib/metadata";
-import { postsWithTag, tags, type Tag } from "@/lib/posts";
+import { postsWithTag, resolveTag, tagPath, tagSlugs, tags } from "@/lib/posts";
 
 type Props = { params: Promise<{ tag: string }> };
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return tags.map((tag) => ({ tag }));
+  return tags.flatMap((tag) => [{ tag: tagSlugs[tag] }, { tag }]);
 }
 
-/** 日本語のタグ名はエンコードされた状態で渡ってくる場合があるため両方に対応する */
-function resolveTag(raw: string): Tag | undefined {
-  let name = raw;
+function decodedTag(raw: string) {
   try {
-    name = decodeURIComponent(raw);
+    return decodeURIComponent(raw);
   } catch {
-    // そのまま使う
+    return raw;
   }
-  return tags.find((t) => t === name);
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tag = resolveTag((await params).tag);
   if (!tag) return {};
-  return pageMetadata({ title: tag, path: `/tag/${encodeURIComponent(tag)}/` });
+  return pageMetadata({ title: tag, path: tagPath(tag) });
 }
 
 export default async function Page({ params }: Props) {
-  const tag = resolveTag((await params).tag);
+  const raw = decodedTag((await params).tag);
+  const tag = resolveTag(raw);
   if (!tag) notFound();
+  if (raw !== tagSlugs[tag]) permanentRedirect(tagPath(tag));
 
   return (
     <section className="entry">

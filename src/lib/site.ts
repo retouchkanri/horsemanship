@@ -13,7 +13,7 @@ export const mainNav: NavItem[] = [
   { href: "/", ja: "ホーム", en: "Home" },
   { href: "/about/", ja: "本大会の趣旨・目的", en: "About Competition" },
   { href: "/access/", ja: "会場・アクセス案内", en: "Access" },
-  { href: "/qa/", ja: "よくある質問Ｑ＆Ａ", en: "Ｑ＆Ａ" },
+  { href: "/faq/", ja: "よくある質問Ｑ＆Ａ", en: "Ｑ＆Ａ" },
   { href: "/promoter/", ja: "主催者情報", en: "Promoter" },
   { href: "/contact/", ja: "お問い合わせ", en: "Contact" },
 ];
@@ -23,12 +23,12 @@ export const footerNav: NavItem[] = [
   { href: "/", ja: "ホーム" },
   { href: "/about/", ja: "全国中学生・高校生馬術選手権大会とは？" },
   { href: "/access/", ja: "会場・アクセス案内" },
-  { href: "/qa/", ja: "よくある質問Ｑ＆Ａ" },
+  { href: "/faq/", ja: "よくある質問Ｑ＆Ａ" },
   { href: "/promoter/", ja: "主催者情報" },
   { href: "/contact/", ja: "お問い合わせ" },
   { href: "/champion/", ja: "歴代優勝者・入賞者" },
-  { href: "/koho/", ja: "取材・リリース依頼" },
-  { href: "/daigaku/", ja: "大学馬術部関係者様" },
+  { href: "/press/", ja: "取材・リリース依頼" },
+  { href: "/university/", ja: "大学馬術部関係者様" },
   { href: "/horse/", ja: "主な活躍競技馬紹介" },
   { href: "/support/", ja: "個人・団体・企業協賛のお願い" },
 ];
@@ -36,8 +36,8 @@ export const footerNav: NavItem[] = [
 /** サイドバーの SUB MENU（ja の配列は改行位置） */
 export const subNav: { href: string; lines: string[] }[] = [
   { href: "/champion/", lines: ["歴代優勝者・入賞者"] },
-  { href: "/koho/", lines: ["取材・リリース依頼"] },
-  { href: "/daigaku/", lines: ["大学馬術部関係者様"] },
+  { href: "/press/", lines: ["取材・リリース依頼"] },
+  { href: "/university/", lines: ["大学馬術部関係者様"] },
   { href: "/horse/", lines: ["主な活躍競技馬紹介"] },
   { href: "/support/", lines: ["入賞者への賞品提供", "協賛・協力者様募集"] },
 ];

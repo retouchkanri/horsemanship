@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   description:
     "第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会の参加者募集。開催期間は令和9年1月30日（土）～1月31日（日）。申込期限は令和9年1月20日（水）20時まで。",
   keywords: "インターハイ,高校,馬術,申込,全国,高校生,選手権,大会,RETOUCH FUTURE CUP",
-  path: "/boshu/",
+  path: "/application/",
 });
 
 const zipLink = (

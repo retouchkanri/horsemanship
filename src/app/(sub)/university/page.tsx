@@ -7,7 +7,7 @@ export const metadata = pageMetadata({
   title: "大学馬術部関係者様 全国高校生馬術選手権大会開催",
   description: "大学馬術部への推薦、セレクション制度対応 全国高校生馬術選手権大会",
   keywords: "馬術選手権,乗馬クラブ,協賛スポンサー募集,賞品,全国,全日本,高校生,馬術",
-  path: "/daigaku/",
+  path: "/university/",
 });
 
 export default function Page() {

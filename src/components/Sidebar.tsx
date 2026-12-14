@@ -28,7 +28,7 @@ export function Sidebar() {
         </ul>
       </section>
       <p className={styles.banner}>
-        <Link href="/boshu/">
+        <Link href="/application/">
           <Img
             src="/images/theme/img/top/ban_boshu_21_2.png"
             alt="第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会 参加者募集"

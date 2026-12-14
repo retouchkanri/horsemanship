@@ -6,8 +6,8 @@ import styles from "./HomePage.module.css";
 
 const menuImages: { href: string; src: ImageSrc; alt: string; wide?: boolean }[] = [
   { href: "/champion/", src: "/images/theme/img/top/img_001.jpg", alt: "歴代優勝者・入賞者" },
-  { href: "/koho/", src: "/images/theme/img/top/img_002.jpg", alt: "取材・リリース依頼" },
-  { href: "/daigaku/", src: "/images/theme/img/top/img_003.jpg", alt: "大学馬術部関係者様" },
+  { href: "/press/", src: "/images/theme/img/top/img_002.jpg", alt: "取材・リリース依頼" },
+  { href: "/university/", src: "/images/theme/img/top/img_003.jpg", alt: "大学馬術部関係者様" },
   { href: "/horse/", src: "/images/theme/img/top/img_004.jpg", alt: "主な活躍競技馬紹介" },
   { href: "/support/", src: "/images/theme/img/top/img_005.jpg", alt: "個人・団体・企業協賛のお願い", wide: true },
 ];
@@ -72,7 +72,7 @@ export function HomePage() {
             </div>
 
             <div className={`${styles.banner} reveal`}>
-              <Link href="/boshu/">
+              <Link href="/application/">
                 <Img
                   src="/images/theme/img/top/ban_boshu_21_2.png"
                   alt="第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会 参加者募集"

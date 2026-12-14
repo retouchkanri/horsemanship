@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   description:
     "全国高校馬術競技大として全国高校生馬術選手権大会を開催！引退競走馬を馬術競技馬に転身した馬たちが集結。中学生・高校生のための馬術大会。全国高校生馬術選手権大会（主催：馬事学院）千葉県山武市雨坪10番地、馬術スポンサー募集。",
   keywords: "全国,全日本,馬術,高校生,参加条件,参加したい,評判,口コミ,馬術選手権大会",
-  path: "/qa/",
+  path: "/faq/",
 });
 
 const items: { q: ReactNode; a: ReactNode }[] = [
@@ -25,7 +25,7 @@ const items: { q: ReactNode; a: ReactNode }[] = [
         </strong>
         です。1回戦60cm～決勝戦100㎝程度になります。比較的安心して飛越する馬を主催者側で用意しています。詳細は、
         <strong>
-          <Link href="/boshu/">参加要項のページ</Link>
+          <Link href="/application/">参加要項のページ</Link>
         </strong>
         をご参照ください。
       </>

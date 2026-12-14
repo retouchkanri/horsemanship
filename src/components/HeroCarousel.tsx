@@ -74,7 +74,7 @@ export function HeroCarousel() {
               aria-label={`${i + 1} / ${count}`}
             >
               <Link
-                href="/boshu/"
+                href="/application/"
                 aria-label="第22回 RETOUCH FUTURE CUP 全国中学生・高校生馬術選手権大会のお申し込み"
                 tabIndex={pos === "center" ? undefined : -1}
                 draggable={false}

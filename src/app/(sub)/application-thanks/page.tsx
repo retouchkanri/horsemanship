@@ -5,7 +5,7 @@ export const metadata = pageMetadata({
   title: "エントリーの仮お申し込み有難うございました。",
   description: "エントリーの仮お申し込み有難うございました。",
   keywords: "インターハイ,高校,馬術,申込,全国,高校生,選手権,大会",
-  path: "/boshu_thanks/",
+  path: "/application-thanks/",
 });
 
 export default function Page() {

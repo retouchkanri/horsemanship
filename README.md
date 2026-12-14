@@ -19,26 +19,28 @@ npm run lint     # ESLint
 
 ## ページ一覧
 
-URL は旧サイトと同じ（末尾スラッシュ付き）です。
+URL は末尾スラッシュ付きです。旧サイトの日本語由来スラッグは、新しい英語スラッグへリダイレクトします。
 
 | URL | ページ |
 | --- | --- |
 | `/` , `/page/2/` | ホーム |
 | `/about/` | 本大会の趣旨・目的 |
 | `/access/` | 会場・アクセス案内 |
-| `/qa/` | よくある質問Ｑ＆Ａ |
+| `/faq/` | よくある質問Ｑ＆Ａ |
 | `/promoter/` | 主催者情報 |
-| `/contact/` → `/contact_thanks/` | お問い合わせ（フォーム）→ 完了 |
-| `/boshu/` → `/boshu_thanks/` | 参加お申し込み（フォーム）→ 完了 |
-| `/support/` → `/support_thanks/` | 協賛スポンサー募集（フォーム）→ 完了 |
+| `/contact/` → `/contact-thanks/` | お問い合わせ（フォーム）→ 完了 |
+| `/application/` → `/application-thanks/` | 参加お申し込み（フォーム）→ 完了 |
+| `/support/` → `/support-thanks/` | 協賛スポンサー募集（フォーム）→ 完了 |
 | `/champion/` | 歴代優勝者・入賞者 |
-| `/koho/` | 取材・リリース依頼 |
-| `/daigaku/` | 大学馬術部関係者様 |
+| `/press/` | 取材・リリース依頼 |
+| `/university/` | 大学馬術部関係者様 |
 | `/horse/` | 主な活躍競技馬紹介 |
 | `/category/topics/` , `/category/topics/page/2/` | トピックス一覧 |
 | `/category/news/` | お知らせ一覧 |
 | `/YYYY/MMDD/ID/`（例 `/2025/0420/393/`） | 記事（13件） |
-| `/tag/馬術大会/` ほか計5件 | タグ一覧 |
+| `/tag/equestrian-competition/` ほか計5件 | タグ一覧 |
+
+旧URL: `/boshu/`, `/boshu_thanks/`, `/koho/`, `/daigaku/`, `/qa/`, `/contact_thanks/`, `/support_thanks/`, `/tag/馬術大会/` など。
 
 ## フォームのメール送信設定
 

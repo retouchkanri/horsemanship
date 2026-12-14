@@ -12,6 +12,30 @@ export const categories: Record<Category["slug"], Category> = {
 export const tags = ["馬術大会", "高校生", "馬術部", "高等学校", "馬の学校"] as const;
 export type Tag = (typeof tags)[number];
 
+/** タグ一覧のURL用スラッグ */
+export const tagSlugs: Record<Tag, string> = {
+  馬術大会: "equestrian-competition",
+  高校生: "high-school-students",
+  馬術部: "equestrian-club",
+  高等学校: "high-school",
+  馬の学校: "horse-school",
+};
+
+export function tagPath(tag: Tag) {
+  return `/tag/${tagSlugs[tag]}/`;
+}
+
+/** 英語スラッグと、旧サイトの日本語タグの両方を受け付ける */
+export function resolveTag(raw: string): Tag | undefined {
+  let name = raw;
+  try {
+    name = decodeURIComponent(raw);
+  } catch {
+    // そのまま使う
+  }
+  return tags.find((tag) => tag === name || tagSlugs[tag] === name);
+}
+
 export type Post = {
   id: number;
   /** 公開日 YYYY-MM-DD */
